@@ -4,6 +4,20 @@
 //   - <p> med texten "Antal dagar: " och antal
 //   - tre knappar: Plus (antal + 1), Minus (antal - 1, avstängd när antal är 0) och Nollställ (tillbaka till 0)
 //   - Tips: onClick={() => setAntal(antal + 1)}
+import Button from "./Button";
+import { useState } from "react";
+
 export default function Raknare() {
-  return <div>Raknare kommer här</div>;
+  const [antal, setAntal] = useState(0);
+
+  return (
+    <div>
+      <p> Antal dagar: {antal} </p>
+      <Button onClick={() => setAntal(antal + 1)}>Plus</Button>
+      <Button onClick={() => setAntal(antal - 1)} disabled={antal === 0}>
+        Minus
+      </Button>
+      <Button onClick={() => setAntal(0)}>Nollställ</Button>
+    </div>
+  );
 }
