@@ -20,8 +20,6 @@ export default function PrylKort({
   favorit,
   onToggleFavorit,
 }: PrylKortProps) {
-  void favorit;
-  void onToggleFavorit;
   return (
     <article className={styles.kort}>
       <div className={styles.bild} aria-hidden="true">

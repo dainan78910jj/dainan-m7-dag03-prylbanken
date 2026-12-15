@@ -15,7 +15,8 @@ import { toggleFavorit } from "./utils/favoriter.ts";
 export default function App() {
   const [favoriter, setFavoriter] = useState<number[]>([]);
   function hanteraToggle(id: number) {
-    setFavoriter(toggleFavorit(favoriter, id));
+    const newFavourite = toggleFavorit(favoriter, id);
+    setFavoriter(newFavourite);
   }
 
   return (
